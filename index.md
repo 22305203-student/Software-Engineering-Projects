@@ -17,4 +17,4 @@ The project topic is not decided yet. A short description will be added after th
 
 ## Gantt Chart
 
-![Gantt chart](gantt-chart.png)
+![Gantt chart](gantt-chart%20%282%29.png)
