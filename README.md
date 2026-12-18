@@ -3,10 +3,10 @@
 ## Part 2: Sample Gantt Chart
 
 ### Lab 2 – Gantt Chart Timeline
-![Lab 2 Gantt Timeline](lab2-chart.png)
+![Lab 2 Gantt Timeline](docs/images/lab2-chart.png)
 
 ### Lab 2 – Task Table
-![Lab 2 Task Table](lab2-table.png)
+![Lab 2 Task Table](docs/images/lab2-table.png)
 
 ---
 
@@ -15,10 +15,10 @@
 ## Part 1: Sample Gantt Chart with Resource Assignments
 
 ### Part 1 – Gantt Chart Timeline
-![Lab 3 Part 1 Gantt Timeline](lab3-part1-chart.png)
+![Lab 3 Part 1 Gantt Timeline](docs/images/lab3-part1-chart.png)
 
 ### Part 1 – Task and Resource Table
-![Lab 3 Part 1 Resource Table](lab3-part1-table.png)
+![Lab 3 Part 1 Resource Table](docs/images/lab3-part1-table.png)
 
 **Resource Allocation Explanation:**
 - **Alex Chen (Project Manager):** Requirements gathering, use case analysis, UAT, documentation.
@@ -32,10 +32,10 @@
 ## Part 2: Term Project Plan and Gantt Chart
 
 ### Part 2 – Term Project Gantt Timeline
-![Lab 3 Part 2 Gantt Timeline](lab3-part2-chart.png)
+![Lab 3 Part 2 Gantt Timeline](docs/images/lab3-part2-chart.png)
 
 ### Part 2 – Term Project Task and Resource Table
-![Lab 3 Part 2 Resource Table](lab3-part2-table.png)
+![Lab 3 Part 2 Resource Table](docs/images/lab3-part2-table.png)
 
 **Project Plan Description & Assumptions:**
 This Gantt chart outlines our term project plan across requirements, design, implementation, testing, and documentation/deployment. We assume frontend and backend development run in parallel after architecture, wireframes, and repository setup are complete.
