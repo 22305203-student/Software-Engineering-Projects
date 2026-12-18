@@ -1,5 +1,3 @@
----
-
 # Lab 2: Resource Allocation and Project Planning
 
 ## Part 1: Sample Gantt Chart with Resource Assignments
