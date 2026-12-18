@@ -1,23 +1,16 @@
-# Lab 2: Resource Allocation and Project Planning
+# Lab 2: Gantt Chart and Project Schedule
 
-## Part 1: Sample Gantt Chart with Resource Assignments
+## Part 2: Sample Gantt Chart
 
 ### Lab 2 – Gantt Chart Timeline
 ![Lab 2 Gantt Timeline](lab2-chart.png)
 
-### Lab 2 – Task and Resource Table
-![Lab 2 Resource Table](lab2-table.png)
-
-**Resource Allocation Explanation:**
-- **Alex Chen (Project Manager):** Requirements gathering, use case analysis, UAT, documentation.
-- **Jamie Lee (Lead Developer/Backend):** System architecture, database design, backend development, API integration, bug fixing.
-- **Taylor Smith (Frontend Developer):** UI/UX prototyping, frontend development, API integration.
-- **Morgan Brown (QA/Tester):** Unit/integration testing, UAT, bug fixing.
-- **Casey Johnson (DevOps/Support):** Environment setup, deployment preparation, final deployment, documentation.
+### Lab 2 – Task Table
+![Lab 2 Task Table](lab2-table.png)
 
 ---
 
-# Lab 3: Term Project Plan and Gantt Chart
+# Lab 3: Resource Allocation and Project Planning
 
 ## Part 1: Sample Gantt Chart with Resource Assignments
 
@@ -26,6 +19,13 @@
 
 ### Part 1 – Task and Resource Table
 ![Lab 3 Part 1 Resource Table](lab3-part1-table.png)
+
+**Resource Allocation Explanation:**
+- **Alex Chen (Project Manager):** Requirements gathering, use case analysis, UAT, documentation.
+- **Jamie Lee (Lead Developer/Backend):** System architecture, database design, backend development, API integration, bug fixing.
+- **Taylor Smith (Frontend Developer):** UI/UX prototyping, frontend development, API integration.
+- **Morgan Brown (QA/Tester):** Unit/integration testing, UAT, bug fixing.
+- **Casey Johnson (DevOps/Support):** Environment setup, deployment preparation, final deployment, documentation.
 
 ---
 
