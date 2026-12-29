@@ -46,3 +46,5 @@ This Gantt chart outlines our term project plan across requirements, design, imp
 - **Taylor Smith:** Frontend Developer – wireframes, frontend UI
 - **Morgan Brown:** QA/Tester – testing, UAT, bug fixing
 - **Casey Johnson:** DevOps/Support – GitHub setup, deployment, documentation
+
+  [Lab 3: Use Case Diagrams](lab3.md)
